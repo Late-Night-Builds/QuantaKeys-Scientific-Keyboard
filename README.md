@@ -1,17 +1,35 @@
 # QuantaKeys — The Scientific Keyboard for Students
 
-Studying science on your phone just got easier. 🔬
+**QuantaKeys** makes scientific typing easier on Android. Access scientific symbols from dedicated keypads, type equations and chemistry formulas in other apps, use AI-assisted equation features, and sync custom keypads across devices.
 
-QuantaKeys puts every scientific symbol on one-tap keypads — type equations, chemistry formulas and physics symbols in any app, let AI solve equations for you, and sync your custom keypads across your devices.
+## Features
 
-⚡ **Advanced Symbols packs**
-- 1 device — ₹59
-- 2 devices — ₹99
-- 3 devices — ₹149
+- **Scientific symbols:** one-tap access to symbols used in mathematics, chemistry, and physics.
+- **Equation assistance:** AI-powered features to help work with equations.
+- **Custom keypads:** create and use keypads suited to your workflow.
+- **Keypad sync:** keep custom keypads available across supported devices.
 
-🔁 **Format-conversion pass** — ₹30/week
+## Advanced Symbols Packs
 
-Built by Late Night Builds. Download free on Google Play:
-https://play.google.com/store/apps/details?id=com.latenightbuilds.quantakeys
+| Devices | Price |
+|---|---:|
+| 1 device | ₹59 |
+| 2 devices | ₹99 |
+| 3 devices | ₹149 |
+
+## Format-conversion pass
+
+₹30 per week.
+
+Prices and feature availability may change; check the app for current details.
+
+## Download
+
+[Download QuantaKeys free on Google Play](https://play.google.com/store/apps/details?id=com.latenightbuilds.quantakeys)
+
+Built by **Late Night Builds**.
+
+- Website: https://latenightbuilds.in
+- GitHub organization: https://github.com/Late-Night-Builds
 
 #QuantaKeys #ScientificKeyboard #JEE #NEET #ScienceStudents #StudyTools #GooglePlay #LateNightBuilds
